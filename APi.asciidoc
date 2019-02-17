@@ -1,4 +1,4 @@
-API
+API现在不能按照下面是用了。需要把User-Agent这个请求头换掉   或者删掉
 电影ID列表
 http://v3.wufazhuce.com:8000/api/onelist/idlist
 
